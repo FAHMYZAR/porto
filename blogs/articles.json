@@ -1,5 +1,21 @@
 [
   {
+    "id": 15,
+    "slug": "server-meta-down-facebook-instagram-whatsapp-gangguan-14-desember-2026",
+    "title": "Server Meta Down: Facebook, Instagram, dan WhatsApp Dilaporkan Gangguan 14 Desember 2026",
+    "excerpt": "Siang ini, 14 Desember 2026, banyak pengguna melaporkan Facebook, Instagram, WhatsApp, dan Threads bermasalah. Ini yang dilaporkan, yang belum jelas, dan yang sebaiknya dilakukan sambil menunggu.",
+    "content": "Siang ini, Senin 14 Desember 2026, linimasa saya ramai dengan keluhan yang sama: layanan Meta lagi bermasalah. Dalam sejam terakhir, banyak pengguna di Indonesia melaporkan tidak bisa mengunggah Reels, foto, dan story di Facebook. Ada juga yang gagal mengirim gambar lewat WhatsApp, Instagram terasa lambat saat mengunggah video, dan Threads dilaporkan memposting berulang.\n\nPola keluhannya menarik. Yang bermasalah kebanyakan bukan membuka aplikasinya, tapi proses mengunggah dan mengirim konten. Buat pengguna biasa mungkin cuma terasa menyebalkan. Buat kreator dan penjual yang jadwal postingnya sudah diatur, gangguan seperti ini bisa mengacaukan rencana satu hari penuh.\n\nSampai artikel ini ditulis, belum ada pengumuman resmi dari Meta soal penyebabnya. Situs pemantau status pihak ketiga juga belum mengonfirmasi adanya insiden resmi. Jadi saya tidak mau buru-buru menyimpulkan ini gangguan total di semua tempat. Yang bisa saya tulis dengan aman: laporan pengguna datang serentak dan gejalanya mirip, jadi besar kemungkinan masalahnya bukan di HP atau koneksi satu orang saja.\n\nKalau kamu ikut kena, langkah pertama cukup cek koneksi sekali saja, misalnya buka situs lain atau ganti jaringan sebentar. Kalau situs lain normal tapi layanan Meta tetap gagal, kemungkinan besar memang harus menunggu dari sisi mereka. Tidak perlu mengulang unggahan berkali-kali, apalagi sampai menghapus aplikasi dan login ulang. Selain melelahkan, unggahan yang menumpuk bisa terbit dobel begitu layanan pulih.\n\nYang lebih berguna: simpan dulu kontenmu sebagai draft atau file lokal, lengkap dengan caption-nya. Kalau kontennya terikat jadwal, misalnya promosi atau pengumuman, kabari audiens lewat kanal lain yang masih jalan. Begitu layanan normal lagi, kamu tinggal menerbitkan ulang tanpa membuat dari nol.\n\nBuat saya, kejadian seperti ini pengingat yang cukup keras soal bergantung pada satu platform. Jadwal posting bisa ketahan, toko yang cuma jualan lewat satu aplikasi bisa ikut berhenti, dan audiens yang cuma ada di satu tempat tidak bisa dihubungi saat tempat itu bermasalah. Punya cadangan kanal, entah itu website sendiri, daftar kontak pelanggan, atau akun di platform lain, bukan lagi sekadar saran teori.\n\nSaya sendiri mengelola beberapa layanan dan kanal konten, dan pelajaran yang sama selalu muncul: yang bisa kita kendalikan adalah persiapan, bukan server orang lain. Simpan aset dan caption di tempat sendiri, jangan hanya di dalam aplikasi. Dengan begitu, gangguan beberapa jam hanya jadi jeda, bukan kehilangan pekerjaan.\n\nUntuk sekarang, kita tunggu saja keterangan resmi dari Meta. Kalau nanti ada penjelasan penyebab atau pernyataan resmi, artikel ini akan saya perbarui. Sementara itu, kalau unggahanmu gagal siang ini, kemungkinan besar bukan salah HP-mu.",
+    "author": "Nuriskha Ainun Fahmi",
+    "date": "2026-12-14",
+    "category": "Technology",
+    "image": "dist/img/blog/meta-down.webp",
+    "tags": [
+      "Meta",
+      "Gangguan Layanan",
+      "Media Sosial"
+    ]
+  },
+  {
     "id": 7,
     "slug": "membangun-bot-whatsapp-pakai-rust-kenapa-bukan-node-js-lagi",
     "title": "Membangun Bot WhatsApp Pakai Rust: Kenapa Bukan Node.js Lagi",
