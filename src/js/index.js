@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     ).join('');
 
                     const links = [
-                        item.live ? `<a href="${item.live}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 bg-primary text-white text-xs font-semibold rounded-full hover:bg-primary/90 transition-colors" aria-label="Buka demo ${item.title}">Live <span aria-hidden="true">&#8599;</span></a>` : '',
+                        item.live ? `<a href="${item.live}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 bg-primary text-white text-xs font-semibold rounded-full hover:bg-primary/90 transition-colors" aria-label="Buka demo ${item.title}">${item.liveLabel || 'Live'} <span aria-hidden="true">&#8599;</span></a>` : '',
                         item.repo ? `<a href="${item.repo}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 border border-slate-300 text-slate-700 text-xs font-semibold rounded-full hover:border-primary hover:text-primary transition-colors" aria-label="Buka repo ${item.title}">GitHub</a>` : ''
                     ].join('');
                     const linksRow = links
