@@ -2,7 +2,7 @@
   {
     "description": "Aplikasi kasir Flutter offline-first untuk TB Sumberagung. Kelola stok, transaksi tunai dan BON, buku hutang, gaji pegawai, sampai laporan keuangan, tersinkron ke backend Express + SQLite dan Cloudflare R2. Project private, uji coba lewat WhatsApp.",
     "id": 23,
-    "image": "dist/img/galeri/sumberkasir-v2.webp",
+    "image": "dist/img/galeri/sumberkasir-v3.webp",
     "live": "https://wa.me/6285226166485?text=Halo%2C%20saya%20lihat%20project%20SumberKasir%20di%20portfolio.%20Boleh%20minta%20info%20/%20uji%20coba%20aplikasinya%3F",
     "liveLabel": "Private Project",
     "tags": [
