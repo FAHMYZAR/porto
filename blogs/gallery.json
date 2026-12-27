@@ -1,5 +1,18 @@
 [
   {
+    "description": "Demo aplikasi kasir kedai dalam satu file HTML. Coba kasir, kelola stok, pesan dari meja, kasbon pelanggan, shift, dan laporan, sampai Pusat Kendali multi-usaha. Tiga tampilan Mitra, Pembeli, dan Kendali bisa dicoba langsung tanpa daftar.",
+    "id": 24,
+    "image": "dist/img/galeri/kedai-fahmyzzx.webp",
+    "live": "https://kedai.disitus.web.id",
+    "tags": [
+      "JavaScript",
+      "POS",
+      "Kasir Kedai",
+      "Demo Interaktif"
+    ],
+    "title": "Kedai Fahmyzzx"
+  },
+  {
     "description": "Aplikasi kasir Flutter semi-offline untuk TB Sumberagung. Kelola stok, transaksi tunai dan BON, buku hutang, gaji pegawai, sampai laporan keuangan, dengan backup data lewat Telegram. Project private, uji coba lewat WhatsApp.",
     "id": 23,
     "image": "dist/img/galeri/sumberkasir-v7.webp",
