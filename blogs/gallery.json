@@ -1,6 +1,6 @@
 [
   {
-    "description": "Demo aplikasi kasir kedai dalam satu file HTML. Coba kasir, kelola stok, pesan dari meja, kasbon pelanggan, shift, dan laporan, sampai Pusat Kendali multi-usaha. Tiga tampilan Mitra, Pembeli, dan Kendali bisa dicoba langsung tanpa daftar.",
+    "description": "Aplikasi kasir untuk kedai dan usaha kuliner. Kelola transaksi, stok, pesanan dari meja, kasbon pelanggan, shift kasir, dan laporan penjualan dalam satu tempat, lengkap dengan Pusat Kendali untuk memantau banyak usaha sekaligus.",
     "id": 24,
     "image": "dist/img/galeri/kedai-fahmyzzx.webp",
     "live": "https://kedai.disitus.web.id",
@@ -8,7 +8,7 @@
       "JavaScript",
       "POS",
       "Kasir Kedai",
-      "Demo Interaktif"
+      "Multi-Usaha"
     ],
     "title": "Kedai Fahmyzzx"
   },
