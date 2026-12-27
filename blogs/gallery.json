@@ -27,7 +27,7 @@
     "title": "SumberKasir"
   },
   {
-    "description": "Kalkulator Ceria, website edukasi status gizi remaja. Hitung IMT dan Z-score dari tabel WHO, ikut kuis, dan baca tips gizi, semua dalam satu file HTML yang tetap jalan offline.",
+    "description": "Kalkulator Ceria, platform edukasi status gizi remaja. Hitung IMT dan Z-score berdasarkan tabel WHO, ikuti kuis interaktif, dan baca tips gizi untuk kebiasaan makan yang lebih sehat.",
     "id": 22,
     "image": "dist/img/galeri/kalcer.webp",
     "live": "https://kalcer.owebku.site",
